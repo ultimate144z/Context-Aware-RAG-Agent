@@ -144,11 +144,17 @@ pip install -r requirements.txt
 
 4. **Configure environment** (Optional)
 
-Create a `.env` file to redirect model caches to a different drive:
+Create a `.env` file to redirect model caches to a custom location:
 ```ini
-OLLAMA_MODELS=G:\AI_Projects\.ollama\models
-TRANSFORMERS_CACHE=G:\AI_Projects\cache\transformers
-HF_HOME=G:\AI_Projects\cache\huggingface
+# Linux/Mac
+OLLAMA_MODELS=/path/to/.ollama/models
+TRANSFORMERS_CACHE=/path/to/cache/transformers
+HF_HOME=/path/to/cache/huggingface
+
+# Windows
+# OLLAMA_MODELS=C:\Users\you\.ollama\models
+# TRANSFORMERS_CACHE=C:\Users\you\cache\transformers
+# HF_HOME=C:\Users\you\cache\huggingface
 ```
 
 5. **Install LLM backend**

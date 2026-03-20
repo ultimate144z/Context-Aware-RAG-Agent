@@ -13,6 +13,6 @@
   },
   "vector_store": {
     "type": "chroma",
-    "persist_directory": "G:/AI_Projects/context_aware_rag_agent/data/embeddings"
+    "persist_directory": "data/embeddings"
   }
 }
