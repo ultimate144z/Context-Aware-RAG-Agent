@@ -68,7 +68,11 @@ class RAGPipeline:
         self.paths_config = load_json_config(f"{config_dir}/paths_config.json")
         self.model_config = load_json_config(f"{config_dir}/model_config.json")
         self.settings = load_yaml_config(f"{config_dir}/settings.yaml")
-        
+
+        # Allow OLLAMA_HOST environment variable to override config (useful for Docker)
+        if os.getenv('OLLAMA_HOST'):
+            self.paths_config['ollama']['host'] = os.getenv('OLLAMA_HOST')
+
         self.logger.info("✓ Loaded configurations")
         
         # Initialize components (lazy loading)
